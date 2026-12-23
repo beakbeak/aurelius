@@ -2,7 +2,7 @@
   "type": "module",
   "dependencies": {
     "@sveltejs/vite-plugin-svelte": "^7.0.0",
-    "@types/jsdom": "^21.1.7",
+    "@types/jsdom": "^30.0.0",
     "@types/mocha": "^10.0.10",
     "@types/node": "^22.13.10",
     "@types/wicg-mediasession": "^1.1.8",
@@ -15,7 +15,7 @@
   },
   "devDependencies": {
     "@playwright/cli": "^0.1.1",
-    "jsdom": "^26.0.0",
+    "jsdom": "^31.3.0",
     "mocha": "^12.0.3",
     "mocha-suppress-logs": "^0.6.0",
     "nyc": "^17.1.0",
